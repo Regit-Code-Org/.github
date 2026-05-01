@@ -27,7 +27,7 @@
 ## 📊 Organization Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Regit-Code-Org&show_icons=true&theme=tokyonight&hide_border=true" alt="RegitCode GitHub Stats" />
+ <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Regit-Code-Org&show_icons=true&theme=tokyonight&hide_border=true" alt="RegitCode GitHub Stats" />
 </p>
 
 ---
@@ -35,7 +35,7 @@
 ## 🏆 Top Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Regit-Code-Org&layout=compact&theme=tokyonight&hide_border=true" alt="RegitCode Top Languages" />
+ <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Regit-Code-Org&layout=compact&theme=tokyonight&hide_border=true" alt="RegitCode Top Languages" />
 </p>
 
 ---
